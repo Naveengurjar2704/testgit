@@ -1,0 +1,63 @@
+body {
+  background-color: #f5f7fb;
+}
+
+/* Tabs */
+.loan-tabs {
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+  padding: 0;
+}
+
+.tab-item {
+  padding: 14px 22px;
+  font-size: 14px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.tab-item.active {
+  background: #1d4ed8;
+  color: white;
+  font-weight: 500;
+}
+
+.tab-icon {
+  font-size: 14px;
+}
+
+/* Inputs */
+.custom-input {
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+}
+
+.custom-input:focus {
+  box-shadow: none;
+  border-color: #2563eb;
+}
+
+/* Labels */
+.form-label {
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Button */
+.next-btn {
+  background: #1d4ed8;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+}
+
+.next-btn:hover {
+  background: #1e40af;
+}
